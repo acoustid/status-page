@@ -16,6 +16,7 @@ submission is queued and will be processed.
 We found and fixed the cause, and processing is now running several times
 faster than before, so the queue is shrinking quickly.
 
+- **22:00 UTC** — about 57,000 waiting, about 6 hours behind.
 - **21:30 UTC** — about 87,000 waiting, about 8 hours behind.
 - **21:00 UTC** — about 116,000 waiting, about 9 hours behind.
 - **20:30 UTC** — about 143,000 waiting, about 11 hours behind. Processing
