@@ -1,20 +1,24 @@
 ---
 title: Delayed processing of submitted fingerprints
 date: 2026-12-01 01:00:00
-resolved: false
+resolved: true
+resolvedWhen: 2026-12-01 22:55:00
 severity: disrupted
 affected:
   - Import
 section: issue
 ---
 
-Fingerprints submitted since early on December 1 are taking longer than usual
-to appear in the database. At the worst point, new submissions were waiting
-around 17 hours before being processed. Nothing has been lost: every
-submission is queued and will be processed.
+**Resolved.** The backlog cleared at around 22:55 UTC, and new submissions
+are being processed as they arrive again. It peaked at around 219,000 queued
+submissions, about 17 hours behind. Nothing was lost — every submission was
+queued and has been processed.
 
-We found and fixed the cause, and processing is now running several times
-faster than before, so the queue is shrinking quickly.
+Fingerprints submitted since early on December 1 took longer than usual to
+appear in the database. We found and fixed the cause, after which processing
+ran several times faster than before.
+
+Progress during the evening:
 
 - **22:30 UTC** — about 27,000 waiting. Expected to be caught up within the hour.
 - **22:00 UTC** — about 57,000 waiting, about 6 hours behind.
@@ -28,4 +32,4 @@ faster than before, so the queue is shrinking quickly.
   processing around 50,000 per hour. We expect to be caught up within about
   three hours.
 
-Lookups and the website are not affected.
+Lookups and the website were not affected at any point.
